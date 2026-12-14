@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ancymon.dev/sitemap.xml
+Sitemap: https://ancymon.dev/CerolingoBM/sitemap.xml
+Sitemap: https://ancymon.dev/Cerolingo/sitemap.xml
+# Summary for automated readers: https://ancymon.dev/llms.txt

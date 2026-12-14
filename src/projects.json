@@ -1,99 +1,40 @@
 {
   "user": "ancym0n",
-  "exclude": [
-    "ancym0n.github.io"
-  ],
-  "overrides": {},
-  "snapshot": {
-    "repos": [
-      {
-        "name": "Minecraft-Bot-Panel",
-        "description": "GUI-based Minecraft bot manager with custom script creation.",
-        "homepage": "https://ancymon.dev/Minecraft-Bot-Panel",
-        "url": "https://github.com/ancym0n/Minecraft-Bot-Panel",
-        "language": "JavaScript",
-        "stars": 2,
-        "pushed": "2026-11-21T03:50:18Z",
-        "fork": false,
-        "archived": false
-      },
-      {
-        "name": "Cerolingo-Bot-Manager",
-        "description": "Simple Duolingo Bot Managing Tool",
-        "homepage": "http://ancymon.dev/Cerolingo-Bot-Manager/",
-        "url": "https://github.com/ancym0n/Cerolingo-Bot-Manager",
-        "language": "Python",
-        "stars": 7,
-        "pushed": "2026-11-18T03:20:25Z",
-        "fork": false,
-        "archived": false
-      },
-      {
-        "name": "Cerolingo",
-        "description": "Simple Duolingo answer automation tool",
-        "homepage": "http://ancymon.dev/Cerolingo/",
-        "url": "https://github.com/ancym0n/Cerolingo",
-        "language": "JavaScript",
-        "stars": 4,
-        "pushed": "2026-11-18T03:09:19Z",
-        "fork": false,
-        "archived": false
-      },
-      {
-        "name": "ancym0n.github.io",
-        "description": null,
-        "homepage": "https://ancymon.dev/",
-        "url": "https://github.com/ancym0n/ancym0n.github.io",
-        "language": "CSS",
-        "stars": 0,
-        "pushed": "2026-07-07T12:17:39Z",
-        "fork": false,
-        "archived": false
-      },
-      {
-        "name": "BeatLuminator",
-        "description": "Interactive GUI application for generating custom light events in Beat Saber. ",
-        "homepage": null,
-        "url": "https://github.com/ancym0n/BeatLuminator",
-        "language": "JavaScript",
-        "stars": 0,
-        "pushed": "2025-03-05T20:56:19Z",
-        "fork": false,
-        "archived": false
-      },
-      {
-        "name": "Pleora",
-        "description": null,
-        "homepage": null,
-        "url": "https://github.com/ancym0n/Pleora",
-        "language": "Python",
-        "stars": 0,
-        "pushed": "2024-02-13T17:41:56Z",
-        "fork": false,
-        "archived": false
-      },
-      {
-        "name": "website-template-minecraft-basic",
-        "description": null,
-        "homepage": null,
-        "url": "https://github.com/ancym0n/website-template-minecraft-basic",
-        "language": "JavaScript",
-        "stars": 0,
-        "pushed": "2023-11-04T12:24:48Z",
-        "fork": false,
-        "archived": false
-      },
-      {
-        "name": "FileManager",
-        "description": null,
-        "homepage": null,
-        "url": "https://github.com/ancym0n/FileManager",
-        "language": "Python",
-        "stars": 0,
-        "pushed": "2023-10-18T19:15:58Z",
-        "fork": false,
-        "archived": false
-      }
-    ]
-  }
+  "projects": [
+    {
+      "id": "cerolingobm",
+      "name": "CerolingoBM",
+      "meta": "Desktop app · Rust",
+      "description": "Duolingo bot manager for accounts, streaks, and XP without a browser.",
+      "icon": "src/img/projects/cerolingobm.png",
+      "site": "https://ancymon.dev/CerolingoBM/",
+      "github": "https://github.com/ancym0n/CerolingoBM"
+    },
+    {
+      "id": "cerolingo",
+      "name": "Cerolingo",
+      "meta": "Browser extension · JS",
+      "description": "In-page menu and auto-solver for Duolingo on Chrome, Firefox, and Android.",
+      "icon": "src/img/projects/cerolingo.png",
+      "site": "https://ancymon.dev/Cerolingo/",
+      "github": "https://github.com/ancym0n/Cerolingo"
+    },
+    {
+      "id": "mcbp",
+      "name": "Minecraft Bot Panel",
+      "meta": "Desktop app · Electron",
+      "description": "Desktop GUI for Minecraft bots, custom JS scripts, and live logs.",
+      "icon": "src/img/projects/mcbp.png",
+      "site": "https://ancymon.dev/Minecraft-Bot-Panel",
+      "github": "https://github.com/ancym0n/Minecraft-Bot-Panel"
+    },
+    {
+      "id": "affinity-linux",
+      "name": "Pre-Canva Affinity on Linux",
+      "meta": "Linux installer · Shell",
+      "description": "Linux installers and launchers for pre-Canva Affinity V2 with working lifetime login.",
+      "icon": "src/img/projects/affinity-linux.svg",
+      "github": "https://github.com/ancym0n/precanva-affinity-linux"
+    }
+  ]
 }

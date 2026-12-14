@@ -1,0 +1,15 @@
+# ancymon
+
+> Developer from Poland building bots, desktop apps, and small automations.
+
+- Website: https://ancymon.dev/
+- GitHub: https://github.com/ancym0n
+- Email: ancymon@ancymon.dev
+- Discord: @ancymon
+
+## Projects
+
+- [CerolingoBM](https://ancymon.dev/CerolingoBM/) ([GitHub](https://github.com/ancym0n/CerolingoBM) · [llms.txt](https://ancymon.dev/CerolingoBM/llms.txt)): Desktop Duolingo bot manager built with Rust and Tauri for account creation, streak maintenance, and XP routines.
+- [Cerolingo](https://ancymon.dev/Cerolingo/) ([GitHub](https://github.com/ancym0n/Cerolingo) · [llms.txt](https://ancymon.dev/Cerolingo/llms.txt)): Browser extension adding an in-page menu and auto-solver for Duolingo on Chrome, Firefox, and Firefox for Android.
+- [Minecraft Bot Panel](https://ancymon.dev/Minecraft-Bot-Panel) ([GitHub](https://github.com/ancym0n/Minecraft-Bot-Panel)): Electron desktop GUI for running Minecraft bots, writing custom JavaScript scripts, and viewing live logs.
+- [Pre-Canva Affinity on Linux](https://github.com/ancym0n/precanva-affinity-linux): Linux installers and launchers for pre-Canva Affinity V2 apps with working lifetime license login, Hyprland rules, and Btrfs tweaks.
